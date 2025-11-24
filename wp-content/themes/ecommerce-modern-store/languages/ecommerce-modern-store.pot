@@ -1,0 +1,2422 @@
+# Copyright (C) 2025 WpDevArt
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ecommerce Modern Store 2.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/ecommerce-modern-store\n"
+"POT-Creation-Date: 2025-02-04 14:06:07+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: comments.php:11
+msgctxt "comments title"
+msgid "One thought on \"%2$s\""
+msgid_plural "%1$s thoughts on \"%2$s\""
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:34
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:36
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:37
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:42
+msgid "Comments are closed."
+msgstr ""
+
+#: functions.php:14
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:98
+msgid "Blog Sidebar"
+msgstr ""
+
+#: functions.php:99
+msgid "Default sidebar for blog/archive and post/page."
+msgstr ""
+
+#: functions.php:103
+msgid "Footer Large Widget"
+msgstr ""
+
+#: functions.php:104
+msgid "Large footer widget."
+msgstr ""
+
+#: functions.php:108
+msgid "Footer Widget 1"
+msgstr ""
+
+#: functions.php:109 functions.php:114 functions.php:119 functions.php:124
+msgid "A regular footer widget."
+msgstr ""
+
+#: functions.php:113
+msgid "Footer Widget 2"
+msgstr ""
+
+#: functions.php:118
+msgid "Footer Widget 3"
+msgstr ""
+
+#: functions.php:123
+msgid "Footer Widget 4"
+msgstr ""
+
+#: functions.php:128
+msgid "WooCommerce Sidebar"
+msgstr ""
+
+#: functions.php:129
+msgid "Sidebar for WooCommerce store pages."
+msgstr ""
+
+#: header.php:11
+msgid "Skip to content"
+msgstr ""
+
+#: inc/customizer/custom-controls.php:106
+#: inc/customizer/custom-controls.php:148
+msgid "Upgrade Now"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:4
+msgid "Blog/Archive/Search"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:5
+msgid "Blog/Archive/Search pages settings"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:13
+msgid "Blog/Archive Page"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:22
+msgid "Blog/Archive banner width"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:27
+#: inc/customizer/sections/blog-archive-customizer.php:141
+#: inc/customizer/sections/single-post-customizer.php:28
+#: inc/customizer/sections/single-post-customizer.php:168
+msgid "Narrow"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:28
+#: inc/customizer/sections/blog-archive-customizer.php:142
+#: inc/customizer/sections/single-post-customizer.php:29
+#: inc/customizer/sections/single-post-customizer.php:169
+msgid "Wide"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:36
+msgid "Blog/Archive title alignment"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:41
+#: inc/customizer/sections/blog-archive-customizer.php:155
+#: inc/customizer/sections/single-post-customizer.php:42
+#: inc/customizer/sections/single-post-customizer.php:182
+msgid "Left"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:42
+#: inc/customizer/sections/blog-archive-customizer.php:156
+#: inc/customizer/sections/single-post-customizer.php:43
+#: inc/customizer/sections/single-post-customizer.php:183
+#: inc/customizer/sections/top-header-customizer.php:38
+msgid "Center"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:43
+#: inc/customizer/sections/blog-archive-customizer.php:157
+#: inc/customizer/sections/single-post-customizer.php:44
+#: inc/customizer/sections/single-post-customizer.php:184
+msgid "Right"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:51
+msgid "Blog/Archive banner background color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:60
+msgid "Archive pages banner gradient type"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:65
+#: inc/customizer/sections/blog-archive-customizer.php:179
+#: inc/customizer/sections/custom-homepage-customizer.php:68
+#: inc/customizer/sections/custom-homepage-customizer.php:576
+#: inc/customizer/sections/header-customizer.php:59
+#: inc/customizer/sections/header-customizer.php:229
+#: inc/customizer/sections/logo-customizer.php:58
+#: inc/customizer/sections/single-post-customizer.php:66
+#: inc/customizer/sections/single-post-customizer.php:206
+#: inc/customizer/sections/top-header-customizer.php:66
+msgid "To right"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:66
+#: inc/customizer/sections/blog-archive-customizer.php:180
+#: inc/customizer/sections/custom-homepage-customizer.php:69
+#: inc/customizer/sections/custom-homepage-customizer.php:577
+#: inc/customizer/sections/header-customizer.php:60
+#: inc/customizer/sections/header-customizer.php:230
+#: inc/customizer/sections/logo-customizer.php:59
+#: inc/customizer/sections/single-post-customizer.php:67
+#: inc/customizer/sections/single-post-customizer.php:207
+#: inc/customizer/sections/top-header-customizer.php:67
+msgid "To left"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:67
+#: inc/customizer/sections/blog-archive-customizer.php:181
+#: inc/customizer/sections/custom-homepage-customizer.php:70
+#: inc/customizer/sections/custom-homepage-customizer.php:578
+#: inc/customizer/sections/header-customizer.php:61
+#: inc/customizer/sections/header-customizer.php:231
+#: inc/customizer/sections/logo-customizer.php:60
+#: inc/customizer/sections/single-post-customizer.php:68
+#: inc/customizer/sections/single-post-customizer.php:208
+#: inc/customizer/sections/top-header-customizer.php:68
+msgid "To bottom"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:68
+#: inc/customizer/sections/blog-archive-customizer.php:182
+#: inc/customizer/sections/custom-homepage-customizer.php:71
+#: inc/customizer/sections/custom-homepage-customizer.php:579
+#: inc/customizer/sections/header-customizer.php:62
+#: inc/customizer/sections/header-customizer.php:232
+#: inc/customizer/sections/logo-customizer.php:61
+#: inc/customizer/sections/single-post-customizer.php:69
+#: inc/customizer/sections/single-post-customizer.php:209
+#: inc/customizer/sections/top-header-customizer.php:69
+msgid "To top"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:69
+#: inc/customizer/sections/blog-archive-customizer.php:183
+#: inc/customizer/sections/custom-homepage-customizer.php:72
+#: inc/customizer/sections/custom-homepage-customizer.php:580
+#: inc/customizer/sections/header-customizer.php:63
+#: inc/customizer/sections/header-customizer.php:233
+#: inc/customizer/sections/logo-customizer.php:62
+#: inc/customizer/sections/single-post-customizer.php:70
+#: inc/customizer/sections/single-post-customizer.php:210
+#: inc/customizer/sections/top-header-customizer.php:70
+msgid "To bottom right"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:70
+#: inc/customizer/sections/blog-archive-customizer.php:184
+#: inc/customizer/sections/custom-homepage-customizer.php:73
+#: inc/customizer/sections/custom-homepage-customizer.php:581
+#: inc/customizer/sections/header-customizer.php:64
+#: inc/customizer/sections/header-customizer.php:234
+#: inc/customizer/sections/logo-customizer.php:63
+#: inc/customizer/sections/single-post-customizer.php:71
+#: inc/customizer/sections/single-post-customizer.php:211
+#: inc/customizer/sections/top-header-customizer.php:71
+msgid "To bottom left"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:71
+#: inc/customizer/sections/blog-archive-customizer.php:185
+#: inc/customizer/sections/custom-homepage-customizer.php:74
+#: inc/customizer/sections/custom-homepage-customizer.php:582
+#: inc/customizer/sections/header-customizer.php:65
+#: inc/customizer/sections/header-customizer.php:235
+#: inc/customizer/sections/logo-customizer.php:64
+#: inc/customizer/sections/single-post-customizer.php:72
+#: inc/customizer/sections/single-post-customizer.php:212
+#: inc/customizer/sections/top-header-customizer.php:72
+msgid "To top right"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:72
+#: inc/customizer/sections/blog-archive-customizer.php:186
+#: inc/customizer/sections/custom-homepage-customizer.php:75
+#: inc/customizer/sections/custom-homepage-customizer.php:583
+#: inc/customizer/sections/header-customizer.php:66
+#: inc/customizer/sections/header-customizer.php:236
+#: inc/customizer/sections/logo-customizer.php:65
+#: inc/customizer/sections/single-post-customizer.php:73
+#: inc/customizer/sections/single-post-customizer.php:213
+#: inc/customizer/sections/top-header-customizer.php:73
+msgid "To top left"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:80
+msgid "Archive pages banner gradient color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:89
+msgid "Blog/Archive title color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:102
+msgid "Blog/Archive Page Layout"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:103
+msgid "Choose the blog/archive page layout."
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:108
+#: inc/customizer/sections/blog-archive-customizer.php:222
+#: inc/customizer/sections/single-post-customizer.php:136
+#: inc/customizer/sections/single-post-customizer.php:276
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:32
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:60
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:88
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:112
+#: inc/customizer/sections/blog-archive-customizer.php:226
+#: inc/customizer/sections/single-post-customizer.php:140
+#: inc/customizer/sections/single-post-customizer.php:280
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:36
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:64
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:92
+msgid "No Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:116
+#: inc/customizer/sections/blog-archive-customizer.php:230
+#: inc/customizer/sections/single-post-customizer.php:144
+#: inc/customizer/sections/single-post-customizer.php:284
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:40
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:68
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:96
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:125
+msgid "Search Page"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:136
+msgid "Search page banner width"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:150
+msgid "Search page title alignment"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:165
+msgid "Search page banner background color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:174
+msgid "Search page banner gradient type"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:194
+msgid "Search page banner gradient color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:203
+msgid "Search page title color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:216
+msgid "Search Page Layout"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:217
+msgid "Choose the search page layout."
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:240
+msgid "Search Page button style"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:245
+#: inc/customizer/sections/custom-homepage-customizer.php:344
+#: inc/customizer/sections/custom-homepage-customizer.php:405
+#: inc/customizer/sections/custom-homepage-customizer.php:715
+#: inc/customizer/sections/header-customizer.php:147
+#: inc/customizer/sections/not-found-customizer.php:82
+msgid "Style 1 - WpDevArt Color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:246
+#: inc/customizer/sections/custom-homepage-customizer.php:345
+#: inc/customizer/sections/custom-homepage-customizer.php:406
+#: inc/customizer/sections/custom-homepage-customizer.php:716
+#: inc/customizer/sections/header-customizer.php:148
+#: inc/customizer/sections/not-found-customizer.php:83
+msgid "Style 2 - Grapefruit Red"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:247
+#: inc/customizer/sections/custom-homepage-customizer.php:346
+#: inc/customizer/sections/custom-homepage-customizer.php:407
+#: inc/customizer/sections/custom-homepage-customizer.php:717
+#: inc/customizer/sections/header-customizer.php:149
+#: inc/customizer/sections/not-found-customizer.php:84
+msgid "Style 3 - Blue"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:248
+#: inc/customizer/sections/custom-homepage-customizer.php:347
+#: inc/customizer/sections/custom-homepage-customizer.php:408
+#: inc/customizer/sections/custom-homepage-customizer.php:718
+#: inc/customizer/sections/header-customizer.php:150
+#: inc/customizer/sections/not-found-customizer.php:85
+msgid "Style 4 - Black"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:249
+#: inc/customizer/sections/custom-homepage-customizer.php:348
+#: inc/customizer/sections/custom-homepage-customizer.php:409
+#: inc/customizer/sections/custom-homepage-customizer.php:719
+#: inc/customizer/sections/header-customizer.php:151
+#: inc/customizer/sections/not-found-customizer.php:86
+msgid "Style 5 - Green"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:250
+#: inc/customizer/sections/custom-homepage-customizer.php:349
+#: inc/customizer/sections/custom-homepage-customizer.php:410
+#: inc/customizer/sections/custom-homepage-customizer.php:720
+#: inc/customizer/sections/header-customizer.php:152
+#: inc/customizer/sections/not-found-customizer.php:87
+msgid "Style 6 - Yellow"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:251
+#: inc/customizer/sections/custom-homepage-customizer.php:350
+#: inc/customizer/sections/custom-homepage-customizer.php:411
+#: inc/customizer/sections/custom-homepage-customizer.php:721
+#: inc/customizer/sections/header-customizer.php:153
+#: inc/customizer/sections/not-found-customizer.php:88
+msgid "Style 7 - Custom Green"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:252
+#: inc/customizer/sections/custom-homepage-customizer.php:351
+#: inc/customizer/sections/custom-homepage-customizer.php:412
+#: inc/customizer/sections/custom-homepage-customizer.php:722
+#: inc/customizer/sections/header-customizer.php:154
+#: inc/customizer/sections/not-found-customizer.php:89
+msgid "Style 8 - White"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:253
+#: inc/customizer/sections/custom-homepage-customizer.php:352
+#: inc/customizer/sections/custom-homepage-customizer.php:413
+#: inc/customizer/sections/custom-homepage-customizer.php:723
+#: inc/customizer/sections/header-customizer.php:155
+#: inc/customizer/sections/not-found-customizer.php:90
+msgid "Style 9 - Custom Primary"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:254
+#: inc/customizer/sections/custom-homepage-customizer.php:353
+#: inc/customizer/sections/custom-homepage-customizer.php:414
+#: inc/customizer/sections/custom-homepage-customizer.php:724
+#: inc/customizer/sections/header-customizer.php:156
+#: inc/customizer/sections/not-found-customizer.php:91
+msgid "Style 10 - Custom Secondary"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:261
+#: inc/customizer/sections/custom-homepage-customizer.php:479
+#: inc/customizer/sections/general-customizer.php:4
+#: inc/customizer/sections/header-customizer.php:10
+msgid "General"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:262
+msgid "This is the global options page for the Blog/Archive/Search posts lists."
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:271
+msgid "Summary/Post/Page block background color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:284
+msgid "Enable Default Featured Image"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:285
+msgid "Display the default featured image for posts that do not have a selected featured image."
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:297
+#: inc/customizer/sections/custom-homepage-customizer.php:151
+msgid "Title font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:311
+msgid "Title color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:320
+msgid "Title hover color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:329
+msgid "Title border color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:341
+msgid "Entry metas font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:355
+msgid "Color of the metas"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:364
+msgid "Entry metas hover color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:373
+msgid "Icons color of the metas"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:385
+msgid "Content font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:399
+msgid "Content text color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:411
+msgid "Category font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:425
+msgid "Categories background color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:434
+msgid "Categories text color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:443
+msgid "Categories background hover color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:452
+msgid "Categories text hover color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:460
+msgid "Pagination"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:470
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:293
+msgid "Buttons background color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:480
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:302
+msgid "Text color of active buttons"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:489
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:311
+msgid "Text color of inactive buttons"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:498
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:320
+msgid "Buttons background hover color"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:507
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:329
+msgid "Text color of active buttons on hover"
+msgstr ""
+
+#: inc/customizer/sections/blog-archive-customizer.php:516
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:338
+msgid "Text color of inactive buttons on hover"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:4
+msgid "Custom Homepage"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:5
+msgid "Customize the theme custom homepage"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:10
+msgid "Enable Custom Homepage"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:23
+msgid "Enable custom homepage"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:24
+msgid "Display custom homepage instead of the latest posts"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:30
+msgid "Banner Section"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:40
+msgid "Banner Theme"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:45
+msgid "First Theme"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:46
+msgid "Second Theme"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:54
+msgid "Banner background color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:63
+#: inc/customizer/sections/custom-homepage-customizer.php:571
+#: inc/customizer/sections/header-customizer.php:54
+#: inc/customizer/sections/header-customizer.php:224
+#: inc/customizer/sections/top-header-customizer.php:61
+msgid "Gradient type"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:83
+msgid "Banner background gradient color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:95
+msgid "Banner short description"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:110
+msgid "Short description font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:124
+msgid "Short description color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:136
+msgid "Banner title"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:165
+msgid "Banner title color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:177
+msgid "First sliding text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:192
+msgid "Second sliding text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:207
+msgid "Third sliding text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:222
+msgid "Fourth sliding text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:237
+msgid "Sliding text font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:251
+msgid "Sliding text title color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:263
+msgid "Banner content text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:278
+msgid "Content text font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:292
+msgid "Banner content text color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:305
+msgid "Hide the first button"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:317
+msgid "First button text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:329
+msgid "First button URL"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:339
+msgid "First button style"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:365
+msgid "Hide the second button"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:377
+msgid "Second button text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:389
+msgid "Second button URL"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:400
+msgid "Second button style"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:422
+msgid "Banner Main Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:423
+#: inc/customizer/sections/custom-homepage-customizer.php:438
+#: inc/customizer/sections/custom-homepage-customizer.php:453
+#: inc/customizer/sections/custom-homepage-customizer.php:468
+msgid "Recommended image size ~800*800"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:427
+#: inc/customizer/sections/custom-homepage-customizer.php:442
+#: inc/customizer/sections/custom-homepage-customizer.php:457
+#: inc/customizer/sections/custom-homepage-customizer.php:472
+#: inc/customizer/sections/custom-homepage-customizer.php:552
+#: inc/customizer/sections/not-found-customizer.php:25
+msgid "Select Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:428
+#: inc/customizer/sections/custom-homepage-customizer.php:443
+#: inc/customizer/sections/custom-homepage-customizer.php:458
+#: inc/customizer/sections/custom-homepage-customizer.php:473
+#: inc/customizer/sections/custom-homepage-customizer.php:553
+#: inc/customizer/sections/not-found-customizer.php:26
+msgid "Remove Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:429
+#: inc/customizer/sections/custom-homepage-customizer.php:444
+#: inc/customizer/sections/custom-homepage-customizer.php:459
+#: inc/customizer/sections/custom-homepage-customizer.php:474
+#: inc/customizer/sections/custom-homepage-customizer.php:554
+#: inc/customizer/sections/not-found-customizer.php:27
+msgid "Change Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:437
+msgid "Banner Second Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:452
+msgid "Banner Third Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:467
+msgid "Banner Fourth Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:488
+msgid "Sections Title Color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:494
+msgid "Call to Action Section"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:508
+msgid "Hide Call to Action section"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:520
+msgid "Call to action title"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:535
+msgid "Call to action description"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:547
+msgid "Call To Action Image"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:548
+msgid "Recommended image size ~1200*600"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:562
+msgid "Call to action background color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:591
+msgid "Call to action background gradient color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:603
+msgid "Call to action subtitle"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:615
+msgid "Call to action subtitle color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:628
+msgid "Call to action subtitle font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:645
+msgid "Call to action text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:657
+msgid "Call to action text color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:670
+msgid "Call to action text font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:687
+msgid "Call to action button text"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:699
+msgid "Call to action button URL"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:710
+msgid "Call to action button style"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:728
+msgid "Latest Posts Section"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:742
+msgid "Hide Latest Posts section"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:754
+msgid "Latest Posts section title"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:769
+msgid "Latest Posts section description"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:784
+msgid "The number of posts"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:798
+msgid "Latest posts block bg color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:807
+msgid "Latest posts title color"
+msgstr ""
+
+#: inc/customizer/sections/custom-homepage-customizer.php:816
+msgid "Latest posts text color"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:3
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:15
+msgid "Footer layout"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:16
+msgid "Select the layout of the footer"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:21
+msgid "Large widget on the left"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:25
+msgid "Large widget in the center"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:29
+msgid "Large widget on the right"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:33
+msgid "Four widgets"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:37
+msgid "Four widgets - alternative"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:41
+msgid "Five widgets"
+msgstr ""
+
+#: inc/customizer/sections/footer-customizer.php:54
+msgid "Copyright text"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:5
+msgid "General Settings"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:13
+msgid "Fonts"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:24
+msgid "Select the font"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:29
+msgid "Roboto"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:30
+msgid "Poppins"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:31
+msgid "Open Sans"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:32
+msgid "Alegreya"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:33
+msgid "Alegreya Sans"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:34
+msgid "Lato"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:35
+msgid "Montserrat"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:36
+msgid "Oswald"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:37
+msgid "Raleway"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:38
+msgid "Inknut Antiqua"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:45
+msgid "Primary Button"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:54
+msgid "Primary button background color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:63
+msgid "Primary button text color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:72
+msgid "Primary button background hover color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:81
+msgid "Primary button text hover color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:89
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:98
+msgid "Main container background color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:108
+msgid "Main container heading color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:117
+msgid "Main container text color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:126
+msgid "Main container link color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:135
+msgid "Main container link hover color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:143
+msgid "Sidebar Colors"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:152
+msgid "Widgets background color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:161
+msgid "Widgets shadow color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:170
+msgid "Sidebar headings color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:179
+msgid "Sidebar text color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:188
+msgid "Sidebar link color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:197
+msgid "Sidebar link hover color"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:205
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:218
+msgid "Main container text font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:235
+msgid "Main container link font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:249
+msgid "Link font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:254
+#: inc/customizer/sections/general-customizer.php:310
+#: inc/customizer/sections/general-customizer.php:392
+#: inc/customizer/sections/general-customizer.php:474
+#: inc/customizer/sections/general-customizer.php:556
+#: inc/customizer/sections/general-customizer.php:638
+#: inc/customizer/sections/general-customizer.php:720
+msgid "Thin 100"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:255
+#: inc/customizer/sections/general-customizer.php:311
+#: inc/customizer/sections/general-customizer.php:393
+#: inc/customizer/sections/general-customizer.php:475
+#: inc/customizer/sections/general-customizer.php:557
+#: inc/customizer/sections/general-customizer.php:639
+#: inc/customizer/sections/general-customizer.php:721
+msgid "Normal 400"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:256
+#: inc/customizer/sections/general-customizer.php:312
+#: inc/customizer/sections/general-customizer.php:394
+#: inc/customizer/sections/general-customizer.php:476
+#: inc/customizer/sections/general-customizer.php:558
+#: inc/customizer/sections/general-customizer.php:640
+#: inc/customizer/sections/general-customizer.php:722
+msgid "Semi-Bold 600"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:257
+#: inc/customizer/sections/general-customizer.php:313
+#: inc/customizer/sections/general-customizer.php:395
+#: inc/customizer/sections/general-customizer.php:477
+#: inc/customizer/sections/general-customizer.php:559
+#: inc/customizer/sections/general-customizer.php:641
+#: inc/customizer/sections/general-customizer.php:723
+msgid "Extra-Bold 800"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:265
+msgid "Link font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:270
+#: inc/customizer/sections/general-customizer.php:326
+#: inc/customizer/sections/general-customizer.php:408
+#: inc/customizer/sections/general-customizer.php:490
+#: inc/customizer/sections/general-customizer.php:572
+#: inc/customizer/sections/general-customizer.php:654
+#: inc/customizer/sections/general-customizer.php:736
+msgid "Normal"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:271
+#: inc/customizer/sections/general-customizer.php:327
+#: inc/customizer/sections/general-customizer.php:409
+#: inc/customizer/sections/general-customizer.php:491
+#: inc/customizer/sections/general-customizer.php:573
+#: inc/customizer/sections/general-customizer.php:655
+#: inc/customizer/sections/general-customizer.php:737
+msgid "Italic"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:278
+msgid "Typography H1, H2, H3, H4, H5, H6"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:291
+msgid "Heading H1 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:305
+msgid "Heading H1 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:321
+msgid "Heading H1 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:335
+msgid "Heading H1 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:340
+#: inc/customizer/sections/general-customizer.php:356
+#: inc/customizer/sections/general-customizer.php:422
+#: inc/customizer/sections/general-customizer.php:438
+#: inc/customizer/sections/general-customizer.php:504
+#: inc/customizer/sections/general-customizer.php:520
+#: inc/customizer/sections/general-customizer.php:586
+#: inc/customizer/sections/general-customizer.php:602
+#: inc/customizer/sections/general-customizer.php:668
+#: inc/customizer/sections/general-customizer.php:684
+#: inc/customizer/sections/general-customizer.php:750
+#: inc/customizer/sections/general-customizer.php:766
+msgid "None"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:341
+#: inc/customizer/sections/general-customizer.php:423
+#: inc/customizer/sections/general-customizer.php:505
+#: inc/customizer/sections/general-customizer.php:587
+#: inc/customizer/sections/general-customizer.php:669
+#: inc/customizer/sections/general-customizer.php:751
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:342
+#: inc/customizer/sections/general-customizer.php:424
+#: inc/customizer/sections/general-customizer.php:506
+#: inc/customizer/sections/general-customizer.php:588
+#: inc/customizer/sections/general-customizer.php:670
+#: inc/customizer/sections/general-customizer.php:752
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:343
+#: inc/customizer/sections/general-customizer.php:425
+#: inc/customizer/sections/general-customizer.php:507
+#: inc/customizer/sections/general-customizer.php:589
+#: inc/customizer/sections/general-customizer.php:671
+#: inc/customizer/sections/general-customizer.php:753
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:351
+msgid "Heading H1 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:357
+#: inc/customizer/sections/general-customizer.php:439
+#: inc/customizer/sections/general-customizer.php:521
+#: inc/customizer/sections/general-customizer.php:603
+#: inc/customizer/sections/general-customizer.php:685
+#: inc/customizer/sections/general-customizer.php:767
+msgid "Underline"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:358
+#: inc/customizer/sections/general-customizer.php:440
+#: inc/customizer/sections/general-customizer.php:522
+#: inc/customizer/sections/general-customizer.php:604
+#: inc/customizer/sections/general-customizer.php:686
+#: inc/customizer/sections/general-customizer.php:768
+msgid "Line-through"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:359
+#: inc/customizer/sections/general-customizer.php:441
+#: inc/customizer/sections/general-customizer.php:523
+#: inc/customizer/sections/general-customizer.php:605
+#: inc/customizer/sections/general-customizer.php:687
+#: inc/customizer/sections/general-customizer.php:769
+msgid "Overline"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:373
+msgid "Heading H2 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:387
+msgid "Heading H2 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:403
+msgid "Heading H2 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:417
+msgid "Heading H2 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:433
+msgid "Heading H2 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:455
+msgid "Heading H3 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:469
+msgid "Heading H3 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:485
+msgid "Heading H3 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:499
+msgid "Heading H3 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:515
+msgid "Heading H3 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:537
+msgid "Heading H4 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:551
+msgid "Heading H4 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:567
+msgid "Heading H4 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:581
+msgid "Heading H4 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:597
+msgid "Heading H4 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:619
+msgid "Heading H5 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:633
+msgid "Heading H5 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:649
+msgid "Heading H5 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:663
+msgid "Heading H5 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:679
+msgid "Heading H5 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:701
+msgid "Heading H6 font-size (px)"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:715
+msgid "Heading H6 font weight"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:731
+msgid "Heading H6 font style"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:745
+msgid "Heading H6 font transform"
+msgstr ""
+
+#: inc/customizer/sections/general-customizer.php:761
+msgid "Heading H6 font decoration"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:4
+msgid "Header"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:5
+msgid "Customize the theme header options"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:24
+msgid "Header layout"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:25
+msgid "Select the position of the header elements"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:30
+msgid "All header elements on one line"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:34
+msgid "Logo on the top side of the menu"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:44
+msgid "Header background color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:74
+msgid "Header gradient color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:87
+msgid "Hide the header border"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:96
+msgid "Header border color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:109
+msgid "Hide the action button"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:121
+msgid "Header action button text"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:133
+msgid "Header action button URL"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:142
+msgid "Header action button style"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:161
+msgid "Menu and Search"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:170
+msgid "Search button color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:179
+msgid "Menu items color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:188
+msgid "Sub menu background color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:197
+msgid "Sub menu items color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:206
+msgid "Sub menu border color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:215
+msgid "Mobile toolbar background color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:244
+msgid "Mobile toolbar background gradient color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:253
+msgid "Mobile search button color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:263
+msgid "Mobile menu button color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:272
+msgid "Mobile menu background color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:281
+msgid "Mobile menu link color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:290
+msgid "Mobile menu borders color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:299
+msgid "Mobile sub-menu button BG color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:308
+msgid "Mobile sub-menu button color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:315
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:324
+msgid "WooCommerce account icon color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:333
+msgid "WooCommerce cart icon color"
+msgstr ""
+
+#: inc/customizer/sections/header-customizer.php:342
+msgid "WooCommerce cart number color"
+msgstr ""
+
+#: inc/customizer/sections/logo-customizer.php:13
+msgid "Logo (image) max-height (px)"
+msgstr ""
+
+#: inc/customizer/sections/logo-customizer.php:30
+msgid "Mobile Logo (image) max-height (px)"
+msgstr ""
+
+#: inc/customizer/sections/logo-customizer.php:44
+msgid "Text Logo color"
+msgstr ""
+
+#: inc/customizer/sections/logo-customizer.php:53
+msgid "Text Logo gradient type"
+msgstr ""
+
+#: inc/customizer/sections/logo-customizer.php:73
+msgid "Text Logo gradient color"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:3
+msgid "404 Page"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:11
+msgid "404 Page background color"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:20
+msgid "404 page Image"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:21
+msgid "Recommended image size ~1080*550"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:38
+msgid "404 page title"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:50
+msgid "404 page description"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:59
+msgid "404 page button text"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:68
+msgid "404 page button URL"
+msgstr ""
+
+#: inc/customizer/sections/not-found-customizer.php:77
+msgid "Back to Homepage button style"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:13
+#: inc/customizer/sections/premium-features-list.php:34
+#: inc/customizer/sections/premium-features-list.php:56
+#: inc/customizer/sections/premium-features-list.php:77
+#: inc/customizer/sections/premium-features-list.php:99
+#: inc/customizer/sections/premium-features-list.php:124
+msgid "Even More Options in the Premium Version!"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:16
+#: inc/customizer/sections/premium-features-list.php:182
+msgid "+40 Other Popular Fonts"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:17
+#: inc/customizer/sections/premium-features-list.php:42
+#: inc/customizer/sections/premium-features-list.php:63
+#: inc/customizer/sections/premium-features-list.php:85
+#: inc/customizer/sections/premium-features-list.php:110
+#: inc/customizer/sections/premium-features-list.php:132
+msgid "Wide and Full-Width Layouts"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:18
+#: inc/getting-started/theme-page.php:123
+msgid "Preloader"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:19
+msgid "Customizable Search Overlay"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:20
+msgid "Back To Top Button"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:21
+#: inc/customizer/sections/premium-features-list.php:43
+#: inc/customizer/sections/premium-features-list.php:64
+#: inc/customizer/sections/premium-features-list.php:86
+#: inc/customizer/sections/premium-features-list.php:111
+#: inc/customizer/sections/premium-features-list.php:133
+#: inc/customizer/sections/premium-features-list.php:164
+#: inc/customizer/sections/premium-features-list.php:185
+#: inc/customizer/sections/premium-features-list.php:212
+#: inc/customizer/sections/premium-features-list.php:239
+#: inc/customizer/sections/premium-features-list.php:260
+#: inc/customizer/sections/premium-features-list.php:282
+#: inc/customizer/sections/premium-features-list.php:313
+#: inc/customizer/sections/premium-features-list.php:342
+#: inc/customizer/sections/premium-features-list.php:372
+#: inc/customizer/sections/premium-features-list.php:401
+#: inc/customizer/sections/premium-features-list.php:421
+#: inc/customizer/sections/premium-features-list.php:441
+#: inc/customizer/sections/premium-features-list.php:464
+#: inc/customizer/sections/premium-features-list.php:487
+msgid "... and Other Premium Features"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:37
+#: inc/customizer/sections/premium-features-list.php:203
+msgid "Sticky Header Feature"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:38
+#: inc/customizer/sections/premium-features-list.php:206
+msgid "Sticky Header Feature for Mobile"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:39
+msgid "Logo Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:40
+#: inc/customizer/sections/premium-features-list.php:257
+msgid "Search Button Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:41
+#: inc/customizer/sections/premium-features-list.php:279
+msgid "Woo Cart Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:59
+msgid "Post/Page Title Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:60
+msgid "Post/Page Banner Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:61
+msgid "4 Animated Banner Elements"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:62
+#: inc/customizer/sections/premium-features-list.php:84
+#: inc/customizer/sections/premium-features-list.php:310
+#: inc/customizer/sections/premium-features-list.php:339
+#: inc/customizer/sections/premium-features-list.php:369
+#: inc/customizer/sections/premium-features-list.php:398
+msgid "Animated Elements Colors"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:80
+#: inc/customizer/sections/premium-features-list.php:418
+msgid "Images Hover Effects"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:81
+msgid "Archive/Search Page Title Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:82
+msgid "Archive/Search Page Banner Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:83
+#: inc/customizer/sections/premium-features-list.php:307
+#: inc/customizer/sections/premium-features-list.php:336
+#: inc/customizer/sections/premium-features-list.php:366
+#: inc/customizer/sections/premium-features-list.php:395
+msgid "4 Animated Elements"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:102
+#: inc/customizer/sections/premium-features-list.php:438
+msgid "+4 Beautiful Banner Themes"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:103
+msgid "WooCommerce Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:104
+msgid "Sales Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:105
+msgid "Achievements Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:106
+msgid "Advantages Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:107
+msgid "Services Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:108
+#: inc/customizer/sections/premium-features-list.php:458
+msgid "Sections Description Color"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:109
+#: inc/customizer/sections/premium-features-list.php:461
+msgid "Sections Title Lines Color"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:127
+msgid "WooCommerce Search Bar Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:128
+msgid "Customizable Category List and Search Bar"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:129
+msgid "WooCommerce Breadcrumbs"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:130
+msgid "WooCommerce Header Cart Design"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:131
+msgid "WooCommerce Sidebar Options"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:150
+#: inc/customizer/sections/premium-features-list.php:177
+#: inc/customizer/sections/premium-features-list.php:198
+#: inc/customizer/sections/premium-features-list.php:225
+#: inc/customizer/sections/premium-features-list.php:252
+#: inc/customizer/sections/premium-features-list.php:274
+#: inc/customizer/sections/premium-features-list.php:296
+#: inc/customizer/sections/premium-features-list.php:325
+#: inc/customizer/sections/premium-features-list.php:355
+#: inc/customizer/sections/premium-features-list.php:384
+#: inc/customizer/sections/premium-features-list.php:413
+#: inc/customizer/sections/premium-features-list.php:433
+#: inc/customizer/sections/premium-features-list.php:453
+#: inc/customizer/sections/premium-features-list.php:476
+msgid "More Features in the Premium Version!"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:155
+msgid "Text Logo animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:158
+msgid "Text Logo font-size"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:161
+msgid "Text Logo font weight"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:209
+msgid "Animations for Header Elements"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:230
+msgid "Address Section"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:233
+msgid "Phone/Email/Address Icon Color"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:236
+msgid "Animations for Top Header Elements"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:301
+#: inc/customizer/sections/premium-features-list.php:330
+#: inc/customizer/sections/premium-features-list.php:360
+#: inc/customizer/sections/premium-features-list.php:389
+msgid "Title Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:304
+#: inc/customizer/sections/premium-features-list.php:333
+#: inc/customizer/sections/premium-features-list.php:363
+#: inc/customizer/sections/premium-features-list.php:392
+#: inc/getting-started/theme-page.php:118
+msgid "Banner Animations"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:481
+msgid "+4 Beautiful Footer Themes"
+msgstr ""
+
+#: inc/customizer/sections/premium-features-list.php:484
+msgid "Copyright section image"
+msgstr ""
+
+#: inc/customizer/sections/premium-link-section.php:11
+msgid "Ecommerce Modern Store"
+msgstr ""
+
+#: inc/customizer/sections/premium-link-section.php:12
+msgid "Premium"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:4
+msgid "Single Post/Page"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:5
+msgid "Single Post/Page settings"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:13
+msgid "Single Post"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:23
+msgid "Single post banner width"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:37
+#: inc/customizer/sections/single-post-customizer.php:177
+msgid "Position of elements"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:52
+msgid "Single post banner BG color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:61
+msgid "Single post banner gradient type"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:81
+msgid "Single post banner gradient color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:90
+msgid "Banner/Single Post title color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:99
+#: inc/customizer/sections/single-post-customizer.php:239
+msgid "Banner text color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:108
+#: inc/customizer/sections/single-post-customizer.php:248
+msgid "Banner link color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:117
+#: inc/customizer/sections/single-post-customizer.php:257
+msgid "Banner link hover color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:130
+msgid "Single Post Layout"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:131
+msgid "Choose the single post layout."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:153
+msgid "Single Page"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:163
+msgid "Single page banner width"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:192
+msgid "Single page banner BG color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:201
+msgid "Single page banner gradient type"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:221
+msgid "Single page banner gradient color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:230
+msgid "Banner/Single page title color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:270
+msgid "Single Page Layout"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:271
+msgid "Choose the single page layout."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:293
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:294
+msgid "This section is for single posts and pages only. If you want to enable/edit WooCommerce breadcrumbs, you can do so from the WooCommerce WpDevArt section."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:308
+msgid "Enable Post Breadcrumbs"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:309
+msgid "Check the option if you need to display the breadcrumbs for the single post."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:322
+msgid "Enable Page Breadcrumbs"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:323
+msgid "Check the option if you need to display the breadcrumbs for the single page."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:335
+msgid "Breadcrumb Home Text"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:346
+msgid "Comments Box"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:347
+msgid "The Comment Box is a block of user responses. Other comments section settings can be managed on the General settings page (for example, the Post Comment button can be controlled in the Primary Button section, or the text colors for Comment*, Name*, Email*, or Website can be controlled in the Colors section)."
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:356
+msgid "Comments reply box background color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:365
+msgid "Comments reply box text color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:374
+msgid "Comments reply box heading color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:383
+msgid "Comments reply box link color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:392
+msgid "Comments reply box link hover color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:401
+msgid "Comments reply button bg color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:410
+msgid "Comments reply button link color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:419
+msgid "Comments reply button bg hover color"
+msgstr ""
+
+#: inc/customizer/sections/single-post-customizer.php:428
+msgid "Comments reply button link hover color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:3
+msgid "Top Header"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:15
+msgid "Hide Top Header"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:28
+msgid "Top header layout"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:29
+msgid "Select the position of the top header elements"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:34
+msgid "Phone and email on the left side"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:42
+msgid "Phone and email on the right side"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:52
+msgid "Top header background color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:81
+msgid "Top header gradient color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:94
+msgid "Hide top header border"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:103
+msgid "Top header border color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:112
+msgid "Top header text color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:124
+msgid "Phone Number"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:137
+msgid "Email"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:148
+msgid "Social icons color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:157
+msgid "Social icons background color"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:170
+msgid "Hide Twitter icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:179
+msgid "Twitter page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:193
+msgid "Hide Facebook icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:202
+msgid "Facebook page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:216
+msgid "Hide Linkedin icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:225
+msgid "Linkedin page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:239
+msgid "Hide YouTube icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:248
+msgid "YouTube page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:262
+msgid "Hide Instagram icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:271
+msgid "Instagram page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:285
+msgid "Hide TikTok icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:294
+msgid "TikTok page URL"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:308
+msgid "Hide Pinterest icon"
+msgstr ""
+
+#: inc/customizer/sections/top-header-customizer.php:317
+msgid "Pinterest page URL"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:4
+msgid "WooCommerce WpDevArt"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:5
+msgid "WooCommerce custom settings"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:13
+msgid "WooCommerce Layout"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:26
+msgid "WooCommerce Shop/Category pages layout"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:27
+msgid "Choose the WooCommerce Shop/Category pages layout."
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:54
+msgid "WooCommerce Products pages layout"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:55
+msgid "Choose the WooCommerce products pages layout."
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:82
+msgid "WooCommerce Cart/Checkout/Account layout"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:83
+msgid "Choose the WooCommerce Cart/Checkout/Account pages layout."
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:105
+msgid "WooCommerce Typography"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:118
+msgid "Text font-size for Woo pages (px)"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:135
+msgid "Link font-size for Woo pages (px)"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:152
+msgid "Title font-size for Woo pages (px)"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:165
+msgid "WooCommerce Primary Button"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:175
+msgid "WooCommerce primary button bg color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:184
+msgid "WooCommerce primary button text color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:193
+msgid "WooCommerce primary button bg hover color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:202
+msgid "WooCommerce primary button text hover color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:210
+msgid "WooCommerce Colors"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:220
+msgid "WooCommerce pages bg color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:230
+msgid "WooCommerce products/summary blocks bg color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:239
+msgid "WooCommerce pages headings color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:248
+msgid "WooCommerce pages text color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:257
+msgid "WooCommerce pages link color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:266
+msgid "WooCommerce pages link hover color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:275
+msgid "WooCommerce rating/star color"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:283
+msgid "WooCommerce Pagination"
+msgstr ""
+
+#: inc/customizer/sections/woocommerce-wpdevart-customizer.php:350
+msgid "Font-size of buttons (px)"
+msgstr ""
+
+#: inc/front-end/woocommerce-wpdevart.php:45
+msgid "Total"
+msgstr ""
+
+#: inc/front-end/wpdevart-breadcrumbs.php:5
+msgid "1"
+msgstr ""
+
+#: inc/getting-started/getting-started.php:18
+msgid "Welcome to %1$s Theme"
+msgstr ""
+
+#: inc/getting-started/getting-started.php:20
+msgid "Get started with %s"
+msgstr ""
+
+#: inc/getting-started/getting-started.php:21
+msgid "%s Premium"
+msgstr ""
+
+#: inc/getting-started/getting-started.php:22
+msgid "To get started, take action and learn more about our theme. If you want to hide this notice, click the Dismiss button in the top right corner."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:9
+msgid "About Theme"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:22
+msgid "Theme Info"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:23
+msgid "Demo"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:24
+msgid "Support"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:25
+msgid "Upgrade to Premium"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:26 inc/getting-started/theme-page.php:64
+msgid "Hire a Developer"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:33
+msgid "Secondary menu"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:34
+msgid "About"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:35
+msgid "Free Vs Pro"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:36
+msgid "FAQ"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:52
+msgid "Theme Customizer"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:53
+msgid "You can edit and change theme options using the customizer. All theme options are available via Customize screen."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:54
+msgid "Customize"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:58
+msgid "Got theme support question?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:59
+msgid "If you have any questions regarding our theme, you can add a support ticket and get fast support from our team."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:60
+msgid "Support Forum"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:65
+msgid "Hire WordPress developers from WpDevArt and you will get a quick and flexible solution at cost-effective rates. Our WordPress experts will help you to solve any problem. We provide different services for WordPress – website customization and development, theme/plugin customization and development, SEO optimization, WordPress integration, website speed optimization, etc. Our experts have over 10 years of experience, so a high-quality job is guaranteed."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:66
+msgid "Check Details"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:77
+msgid "Check out some of the differences between the free and premium versions below:"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:82
+msgid "Free Version"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:83
+msgid "Pro Version"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:88
+msgid "Homepage Premium Sections"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:93
+msgid "+4 Homepage Banner Themes"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:98
+msgid "Animation Effects"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:103
+msgid "Sticky Header"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:108
+msgid "WooCommerce Search Bar"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:113
+msgid "WooCommerce Sales Section"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:128
+msgid "Priority Support"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:133
+msgid "Footer Themes"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:138
+msgid "Fully Responsive Design"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:143
+msgid "Integrated with WooCommerce"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:148
+msgid "Optimized PageSpeed and Clear Codding"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:155
+msgid "Go For Premium"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:169
+msgid "Check out some frequently asked questions below:"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:172
+msgid "How can I display the custom homepage instead of the latest posts on the main page?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:173
+msgid "Go to the theme customize page, then in the left menu, click the Custom Homepage section, go to the Enable Custom Homepage section, and enable the option. Important: You will need to make sure that on the theme Customize page under the Homepage Settings section, the “Your homepage displays” option is set to “Your latest posts.”"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:176
+msgid "What is the difference between the Primary Button and the header/banner/search page and other buttons?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:177
+msgid "The Primary Button is the style of the widget search button and the comments submit button and you can set a custom color for it, while the other buttons are placed on different settings pages and you can choose the color for these buttons from the 10 available colors."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:180
+msgid "How can I add widgets to the WooCommerce sidebar?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:181
+msgid "You need to go to Appearance > Widgets page, find the WooCommerce Sidebar widget and add the widgets you want."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:184
+msgid "What should I do if after successful payment I did not receive a link to download the premium version?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:185
+msgid "You need to contact us using the form on the Contact Us page of our website."
+msgstr ""
+
+#: inc/getting-started/theme-page.php:188
+msgid "Can I use animated elements in the free version?"
+msgstr ""
+
+#: inc/getting-started/theme-page.php:189
+msgid "The animation feature is only available in the premium version, so you need to purchase a theme to use it."
+msgstr ""
+
+#: page.php:18 single.php:15
+msgid "By "
+msgstr ""
+
+#: search.php:8
+msgid "Search results for: "
+msgstr ""
+
+#: search.php:34
+msgid "Nothing Found"
+msgstr ""
+
+#: search.php:35
+msgid "Sorry, but nothing matched your search query. Please try again using other search terms."
+msgstr ""
+
+#: search.php:63
+msgid "Perform a new search:"
+msgstr ""
+
+#: searchform.php:4 sidebar.php:4
+#: template-parts/sidebar/sidebar-woo-wpdevart.php:5
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:8 template-parts/sidebar/sidebar-woo-wpdevart.php:9
+msgid "Tag Cloud"
+msgstr ""
+
+#: sidebar.php:12
+msgid "Login"
+msgstr ""
+
+#: sidebar.php:17 template-parts/sidebar/sidebar-woo-wpdevart.php:13
+msgid "Archives"
+msgstr ""
+
+#: template-parts/content/generic-content.php:4
+#: template-parts/content/woocommerce-content.php:13
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content/posts-list.php:19
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:27
+msgid "No Title"
+msgstr ""
+
+#: template-parts/footer/footer-layout-five.php:59
+#: template-parts/footer/footer-layout-four.php:63
+#: template-parts/footer/footer-layout-one.php:52
+#: template-parts/footer/footer-layout-six.php:68
+#: template-parts/footer/footer-layout-three.php:52
+#: template-parts/footer/footer-layout-two.php:51
+msgid " %s Powered by WordPress."
+msgstr ""
+
+#: template-parts/header/header-layouts/header-layout-one.php:70
+#: template-parts/header/header-layouts/header-layout-two.php:69
+msgid "View your shopping cart"
+msgstr ""
+
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:41
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:46
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:51
+msgid "Demo Post"
+msgstr ""
+
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:42
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:47
+#: template-parts/partials/custom-homepage/wpdevart-latest-post-section.php:52
+msgid "These are just demo posts. Once you add your first post, this demo content will simply disappear."
+msgstr ""
+
+#: template-parts/partials/popup-search.php:7
+msgid "Enter a search term here..."
+msgstr ""
+
+#: template-parts/partials/popup-search.php:27
+msgid "Search term..."
+msgstr ""
+#. Theme Name of the plugin/theme
+msgid "Ecommerce Modern Store"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://wpdevart.com/wordpress-ecommerce-modern-store-theme/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid "Ecommerce Modern Store is a responsive WordPress theme fully integrated with WooCommerce. The theme has a lot of options that allow you to fully customize the layout and design of your blog and store pages. It comes with various built-in sections that are beautifully designed and can be enabled/disabled from the theme Customize/Settings page. The theme has a breadcrumb feature, which means you can easily enable breadcrumbs for single posts and pages. You can find the breadcrumb settings page under the Single Post/Page section and enable or disable it. The breadcrumb colors will be the same as the post/page banner colors, so if you change the banner link/text colors, it will also be applied to the breadcrumb colors. WordPress Ecommerce Modern Store theme also comes with the WooCommerce breadcrumb feature. This feature is included in the premium version of the theme. The custom homepage has two built-in banner themes (plus four additional banner themes for the premium version), and you can choose the one you want to use in the Custom Homepage section. The free version of the theme also includes Call to Action and Latest Posts sections. The premium version of the WordPress Ecommerce Modern Store theme includes even more sections (WooCommerce Products List, WooCommerce Sales, Achievements, Advantages, and Services). All of these sections have a lot of options, so you can change the default values and add the information you need. The design of these sections is also fully customizable. As we mentioned, the WordPress Ecommerce Modern Store theme is fully integrated with WooCommerce, so many WooCommerce settings can be configured directly from the theme settings page. You can add a search bar for the shop page, show/hide the WooCommerce sidebar, change the entire store design. The theme comes with different footer layouts. Six different layouts are available. In different layouts you can use different numbers of widgets: three, four, or five widgets. The premium version also comes with four additional themes for the footer."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "WpDevArt"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://wpdevart.com"
+msgstr ""

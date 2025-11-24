@@ -1,0 +1,191 @@
+# Copyright (C) 2012-2022 Catch Themes
+# This file is distributed under the GNU General Public License v2 or later.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: eCommerceFocus\n"
+"Report-Msgid-Bugs-To: https://catchthemes.com/contact-us/\n"
+"POT-Creation-Date: 2024-03-06 15:11+0545\n"
+"PO-Revision-Date: 2016-12-07 00:45-0500\n"
+"Last-Translator: Catch Themes <info@catchthemes.com>\n"
+"Language-Team: Catch Themes <info@catchthemes.com>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Poedit-KeywordsList: __;_e;_x;esc_html_e;esc_html__;esc_attr_e;esc_attr__;_ex:1,2c;_nx:4c,1,2;"
+"_nx_noop:4c,1,2;_x:1,2c;_n:1,2;_n_noop:1,2;__ngettext_noop:1,2;_c,_nc:4c,1,2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: .\n"
+"X-Textdomain-Support: yes\n"
+"X-Generator: \n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../functions.php:73
+msgctxt "Poppins: on or off"
+msgid "on"
+msgstr ""
+
+#: ../inc/back-compat.php:40 ../inc/back-compat.php:55 ../inc/back-compat.php:73
+msgid ""
+"eCommerceFocus requires at least Photofocus version 1.2.1. Please update Photofocus theme to "
+"latest version. and try again."
+msgstr ""
+
+#: ../inc/customizer/promotion-headline.php:15
+msgid "Promotion Headline"
+msgstr ""
+
+#: ../inc/customizer/promotion-headline.php:25 ../inc/customizer/woo-recent-products.php:27
+msgid "Enable on"
+msgstr ""
+
+#: ../inc/customizer/promotion-headline.php:37
+msgid "Promotion Headline Image"
+msgstr ""
+
+#: ../inc/customizer/promotion-headline.php:47
+#: ../template-parts/hero-content/post-type-hero.php:54
+#: ../template-parts/promotion-headline/post-type-promotion.php:73
+msgid "Page"
+msgstr ""
+
+#: ../inc/customizer/promotion-headline.php:57
+msgid "Sub Title"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:18
+msgid "WooCommerce Recent Products"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:35
+msgid "Recent Products"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:37
+msgid "Headline"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:46
+#: ../template-parts/woo-products-showcase/display-products.php:36
+msgid "This season's top sold products"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:48
+msgid "Sub headline"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:60
+msgid "Save and refresh the page if No. of Products is changed. Set -1 to display all"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:65
+msgid "No of Products"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:75
+msgid "Button Text"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:87
+msgid "Button Link"
+msgstr ""
+
+#: ../inc/customizer/woo-recent-products.php:96
+msgid "Open Link in New Window/Tab"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:47
+msgid "Layout for WooCommerce Pages"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:48
+msgid "WooCommerce Layout"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:52
+msgid "Right Sidebar ( Content, Primary Sidebar )"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:53
+msgid "No Sidebar: Full Width"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:60
+msgid "WooCommerce Options"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:62
+msgid ""
+"Since these options are added via theme support, you will need to save and refresh the "
+"customizer to view the full effect."
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:69
+msgid "Shop Page Subtitle"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:70 ../inc/customizer/woocommerce.php:122
+msgid "This is where you can add new products to your store."
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:80
+msgid "Product Gallery Zoom"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:90
+msgid "Product Gallery Lightbox"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:100
+msgid "Product Gallery Slider"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:109
+msgid "Header Image on Single Product page"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:193
+msgid "Go to My Account"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:193
+msgid "My Account"
+msgstr ""
+
+#: ../inc/customizer/woocommerce.php:244
+msgid "View your shopping cart"
+msgstr ""
+
+#: ../template-parts/hero-content/post-type-hero.php:50
+#: ../template-parts/promotion-headline/post-type-promotion.php:69
+msgid "Pages:"
+msgstr ""
+
+#: ../template-parts/hero-content/post-type-hero.php:67
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: ../template-parts/navigation/navigation-primary.php:12
+msgid "Menu"
+msgstr ""
+
+#: ../template-parts/navigation/navigation-primary.php:30
+#: ../template-parts/navigation/navigation-primary.php:42
+msgid "Primary Menu"
+msgstr ""
+
+#: ../template-parts/navigation/navigation-primary.php:73
+msgid "Social Share"
+msgstr ""
+
+#: ../template-parts/navigation/navigation-primary.php:85
+msgid "Search"
+msgstr ""
+
+#: ../template-parts/woo-products-showcase/display-products.php:35
+msgid "Products Showcase"
+msgstr ""
